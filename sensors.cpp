@@ -48,8 +48,7 @@ class Lidar_Sensor : public Sensor{
     string getType() const {  return type; }
     int getDistance() const { return distance; }
     int getObjectId() const { return object_id; }
-    float getConfidence() const { 
-        
-     }
+    float getConfidence() const { return confidence; }       
+     
     
 };

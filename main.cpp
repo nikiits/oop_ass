@@ -24,8 +24,8 @@ void printHelp( ){
     cout << " . / o o p p r o j _ 2 0 2 5 −− seed 12 −−dimY 50 −− gps 10 20 32 15 " << endl ;
 }
 
-void main(){
-
+int main(){
+ return 0;
 
 
 }
